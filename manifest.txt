@@ -1,4 +1,4 @@
-# FLIGHTSCHOOL_VERSION=2026.09.16.01
+# FLIGHTSCHOOL_VERSION=2026.12.04.01
 X-Plane 9/Output/preferences/Keys X-Plane.prf
 X-Plane 9/Output/preferences/Screen Res.prf
 X-Plane 9/Output/preferences/X-Plane-BINARY.prf
