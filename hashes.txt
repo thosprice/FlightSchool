@@ -1,7 +1,7 @@
-# FLIGHTSCHOOL_VERSION=2026.09.16.01
+# FLIGHTSCHOOL_VERSION=2026.12.04.01
 X-Plane 9/Output/preferences/Keys X-Plane.prf:3a4edb86fc813ffbc22d8523d6e4ba39c36f3e5d262744613bdaeab4cfbb3e9a
 X-Plane 9/Output/preferences/Screen Res.prf:cb1d04946735ad111b5d4d67d57f73d6297ef47dfcf00db135e060d49a2a5a3e
-X-Plane 9/Output/preferences/X-Plane-BINARY.prf:287ee4a4f296a41fc58630ae78aa78a3715847376fa4cb4bc6e6462853cc3d3d
+X-Plane 9/Output/preferences/X-Plane-BINARY.prf:425181019928170afa8b4687bc95d988e231da0c1aff56ac2a9b745b6a6a01c8
 X-Plane 9/Output/preferences/X-Plane.prf:182b6f115af607f942373ed187db65d8b01da096cde06843ee7a1b1315e7c3bc
 X-Plane 9/Output/situations/Big Bear City.sit:b72f4085b9d9936cb6a7ae4c3398c1272e1636c4bb5b4a5d04d9d60ef2f877ed
 X-Plane 9/Output/situations/Borrego Valley.sit:774aad41afd6116834613a6ae184bcbbc2b341a58bede7a07c36749fb45d61f2
